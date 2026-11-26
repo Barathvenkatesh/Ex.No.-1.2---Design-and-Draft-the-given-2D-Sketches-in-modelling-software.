@@ -1,42 +1,52 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
- To sketch the given drawing with dimensions using fusion 360 tool.
+To draw the given 2D sketch with proper dimensions using Autodesk Fusion 360 and prepare the final drawing in ISO standard.
  
 ## REQUIREMENTS
- 1. Autodesk fusion 360
- 2. Windows 10
- 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
- 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+Autodesk Fusion 360 software.
+Windows 10 operating system.
+16 GB RAM.
+Internet connection.
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+ 1. First open autodesk fusion 360 and create a new design file. select the create sketch option to start the drawing.
+
+2. Choose a suitable plane such as XY, XZ or YZ plane based on the given drawing.
+
+3. Use sketching tools like Line, Circle, Arc, Rectangle and Polygon to create the required shapes.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 220951" src="https://github.com/user-attachments/assets/642d3570-7622-442f-afff-a24367d7e871" />
+4. After drawing the basic sketch, use modifying tools like Trim, Mirror, Move and Cut to edit the sketch and remove unwanted parts.
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 220951" src="https://github.com/user-attachments/assets/b50b371a-c523-4edd-9d84-fba649a59d2f" />
+
+5. Use the Inspect option to measure the dimensions of the sketch. Check the length, width and other measurements to make sure the drawing is correct.
+
+  <img width="1920" height="1080" alt="Screenshot 2026-11-26 221044" src="https://github.com/user-attachments/assets/c9a9efe2-0192-493e-851b-0b80b99335ed" />
+
+  6. After completing the sketch, click on Finish Sketch to finalize the drawing.
+
+  <img width="1920" height="1080" alt="Screenshot 2026-11-26 221154" src="https://github.com/user-attachments/assets/9ab7e8a6-27c1-4b0d-82c5-a7ebee312e16" />
+
+  7. Now switch to the Drawing workspace and select the ISO standard for preparing the technical drawing.
+
+  <img width="1920" height="1080" alt="Screenshot 2026-11-26 221207" src="https://github.com/user-attachments/assets/c8bb5606-aa10-487b-8293-6d69ebd9c0cb" />
+
+8. Place the required views on the drawing sheet and adjust their positions to make the drawing clear and properly arranged.
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 224403" src="https://github.com/user-attachments/assets/34c0d304-ac37-45a3-af2f-4efad7092be4" />
+
+
+
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 222029" src="https://github.com/user-attachments/assets/ba846062-b459-4c9a-a791-edd43c3ba16a" />
 
  ## OUTPUT
  
- 
+  <img width="1920" height="1080" alt="Screenshot 2026-11-26 222112" src="https://github.com/user-attachments/assets/0f6006eb-825e-431a-9b12-f13a6adc6eea" />
+
  ## RESULT
- Thus the given sketch is drawn and drafted using fusion 360 tool.
+ The given 2D sketch was created with the required dimensions and drafted using ISO standard in autodesk fusion 360.
+
